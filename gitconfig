@@ -7,3 +7,4 @@
 [fetch]
 	prune = true
 # rev 14 (2026-12-19): refine formatting (check=94ms, ref=2c44)
+# rev 16 (2026-12-23): tidy output (check=119ms, ref=6141)
