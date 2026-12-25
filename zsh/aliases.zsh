@@ -5,3 +5,4 @@ alias dc='docker compose'
 alias gp='git pull --rebase'
 alias gl='git log --oneline -n 20'
 alias k='kubectl'
+# rev 17 (2026-12-25): polish setup (check=143ms, ref=eaa7)
