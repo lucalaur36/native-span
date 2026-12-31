@@ -9,3 +9,4 @@
 # rev 14 (2026-12-19): refine formatting (check=94ms, ref=2c44)
 # rev 16 (2026-12-23): tidy output (check=119ms, ref=6141)
 # CACHE_CAPACITY_19=187
+# CLI_MAX_RETRIES_21=320
